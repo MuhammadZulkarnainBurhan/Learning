@@ -20,6 +20,4 @@ def toLetter(map):
             elif tile == 1: print('X ',end="")
             elif tile == 2: print('O ' , end="")
         print('')
-
-
 toLetter(map2)
